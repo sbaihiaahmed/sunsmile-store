@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FCE4EC"/>
+      <stop offset="100%" style="stop-color:#E3F2FD"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E91E63"/>
+      <stop offset="100%" style="stop-color:#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect fill="url(#bg)" width="600" height="600"/>
+  <rect fill="white" x="50" y="30" width="500" height="540" rx="30" opacity="0.6"/>
+  <!-- Dress silhouette -->
+  <path d="M300,100 C320,100 340,120 340,160 L340,200 L360,280 L380,500 L220,500 L240,280 L260,200 L260,160 C260,120 280,100 300,100 Z" fill="url(#dress)" opacity="0.8"/>
+  <!-- Neckline -->
+  <path d="M270,130 C280,150 290,160 300,160 C310,160 320,150 330,130" fill="white" opacity="0.5"/>
+  <!-- Decorative elements -->
+  <circle cx="200" cy="350" r="5" fill="#FFD700"/>
+  <circle cx="400" cy="350" r="5" fill="#FFD700"/>
+  <circle cx="250" cy="400" r="4" fill="#FFD700"/>
+  <circle cx="350" cy="400" r="4" fill="#FFD700"/>
+  <circle cx="300" cy="450" r="6" fill="#FFD700"/>
+  <text x="300" y="560" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#1E3A8A">Sunsmile</text>
+  <text x="300" y="590" text-anchor="middle" font-family="Arial" font-size="14" fill="#9CA3AF">أناقتك عنواننا</text>
+</svg>

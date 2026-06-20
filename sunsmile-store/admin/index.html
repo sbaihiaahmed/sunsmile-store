@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول - لوحة التحكم Sunsmile</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin-login-body">
+
+  <div class="admin-login-box">
+    <div class="logo">
+      <img src="../images/logo.png" alt="Sunsmile" onerror="this.style.display='none'" style="height:70px;margin:0 auto;">
+      <h2 style="margin-top:15px;background:linear-gradient(135deg,#E91E63,#1E3A8A);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Sunsmile</h2>
+    </div>
+    <h2>🔐 تسجيل الدخول</h2>
+    <p>لوحة تحكم المتجر - الدخول مخصص للمالك فقط</p>
+    <form onsubmit="return adminLogin(event)">
+      <div class="form-group">
+        <label>اسم المستخدم</label>
+        <input type="text" id="username" placeholder="أدخل اسم المستخدم" required autocomplete="off">
+      </div>
+      <div class="form-group">
+        <label>كلمة المرور</label>
+        <input type="password" id="password" placeholder="أدخل كلمة المرور" required>
+      </div>
+      <div class="admin-login-error"></div>
+      <button type="submit" class="btn btn-primary">تسجيل الدخول</button>
+    </form>
+    <div style="margin-top:25px;padding-top:20px;border-top:1px solid var(--gray-200);">
+      <a href="../index.html" style="color:var(--gray-500);font-size:0.9rem;">← العودة للموقع</a>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    // Redirect if already logged in
+    if (localStorage.getItem('sunsmile_admin') === 'true') {
+      window.location.href = 'dashboard.html';
+    }
+  </script>
+</body>
+</html>

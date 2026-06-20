@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunsmile - متجر فساتين وقفاطين نسائية فاخرة. اكتشفي أجمل التصاميم العصرية والتقليدية.">
+  <title>Sunsmile - متجر الفساتين والقفاطين الفاخرة</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span>🌟 شحن مجاني للطلبات فوق 500 د.م.</span>
+      <div>
+        <a href="tel:+212600000000"><i class="fas fa-phone"></i> +212 6 00 00 00 00</a>
+        <a href="https://wa.me/212600000000" target="_blank"><i class="fab fa-whatsapp"></i> واتساب</a>
+        <a href="https://instagram.com/sunsmile" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com/sunsmile" target="_blank"><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container navbar">
+      <button class="hamburger" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Sunsmile" onerror="this.style.display='none'">
+        <span class="logo-text">Sunsmile</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="promotions.html">التخفيضات</a>
+        <a href="new-arrivals.html">وصل حديثاً</a>
+        <a href="about.html">من نحن</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <div class="nav-icons">
+        <a href="#" data-search title="بحث"><i class="fas fa-search"></i></a>
+        <a href="cart.html" title="سلة الشراء">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text fade-in">
+        <h1>
+          تألقي بإطلالة<br>
+          <span>استثنائية</span>
+        </h1>
+        <p>اكتشفي مجموعتنا الفاخرة من الفساتين والقفاطين العصرية والتقليدية. تصاميم حصرية تناسب كل المناسبات وتبرز أناقتك وجمالك.</p>
+        <div class="hero-buttons">
+          <a href="products.html" class="btn btn-primary">تسوقي الآن 🛍️</a>
+          <a href="promotions.html" class="btn btn-secondary">التخفيضات 🔥</a>
+        </div>
+      </div>
+      <div class="hero-image fade-in">
+        <img src="images/placeholders/hero.svg" alt="Sunsmile Fashion">
+        <div class="floating-badge">
+          <div class="badge-icon">✨</div>
+          <div class="badge-text">
+            <strong>تشكيلة حصرية</strong>
+            <small>أكثر من 45 قطعة</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEW ARRIVALS ===== -->
+  <section style="padding: 80px 0;">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">وصل حديثاً</h2>
+        <p class="section-subtitle">أحدث صيحات الموضة لعام 2024</p>
+      </div>
+      <div class="products-grid" id="new-arrivals-grid"></div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="new-arrivals.html" class="btn btn-primary">عرض المزيد ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMOTIONS ===== -->
+  <section style="padding: 80px 0; background: var(--white);">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">التخفيضات 🔥</h2>
+        <p class="section-subtitle">عروض وخصومات لا تقاوم على تشكيلتنا الفاخرة</p>
+      </div>
+      <div class="products-grid" id="promotions-grid"></div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="promotions.html" class="btn btn-primary">عرض الكل ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section style="padding: 80px 0; background: var(--soft-gradient);">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">لماذا Sunsmile؟</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;margin-top:20px;">
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-crown"></i></div>
+          <h3>جودة فاخرة</h3>
+          <p>نقدم أفضل الخامات والتصاميم الحصرية التي تناسب ذوقك الرفيع.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-truck"></i></div>
+          <h3>توصيل سريع</h3>
+          <p>نوصل طلبك لباب منزلك في أسرع وقت وبأمان تام.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-undo-alt"></i></div>
+          <h3>استبدال مجاني</h3>
+          <p>حقوقك مضمونة مع خدمة استبدال وترجيع سهلة ومرنة.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-headset"></i></div>
+          <h3>دعم 24/7</h3>
+          <p>فريقنا جاهز لمساعدتك في أي وقت عبر الواتساب والاتصال.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter">
+    <div class="container">
+      <h2>اشتركي في نشرتنا البريدية</h2>
+      <p>كوني أول من يعرف عن أحدث التصاميم والعروض الحصرية</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault();showToast('تم الاشتراك','شكراً لاشتراكك');this.reset();">
+        <button type="submit">اشتراك</button>
+        <input type="email" placeholder="أدخلي بريدك الإلكتروني" required>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Sunsmile</h3>
+          <p>متجر Sunsmile وجهتك الأولى لأرقى وأجمل الفساتين والقفاطين النسائية. نقدم تشكيلة حصرية من التصاميم العصرية والتقليدية التي تناسب كل المناسبات.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/sunsmile" target="_blank" title="انستغرام"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/sunsmile" target="_blank" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/212600000000" target="_blank" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://tiktok.com/@sunsmile" target="_blank" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="promotions.html">التخفيضات</a></li>
+            <li><a href="new-arrivals.html">وصل حديثاً</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>أقسام</h4>
+          <ul>
+            <li><a href="products.html?category=promotions">التخفيضات</a></li>
+            <li><a href="products.html?category=new">وصل حديثاً</a></li>
+            <li><a href="products.html">جميع المنتجات</a></li>
+            <li><a href="cart.html">سلة الشراء</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><a href="tel:+212600000000"><i class="fas fa-phone"></i> +212 6 00 00 00 00</a></li>
+            <li><a href="https://wa.me/212600000000"><i class="fab fa-whatsapp"></i> واتساب</a></li>
+            <li><a href="mailto:info@sunsmile.ma"><i class="fas fa-envelope"></i> info@sunsmile.ma</a></li>
+            <li><a href="#"><i class="fas fa-map-marker-alt"></i> الدار البيضاء، المغرب</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Sunsmile. جميع الحقوق محفوظة.</p>
+        <p>صُنع بـ ❤️ في المغرب</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SEARCH OVERLAY ===== -->
+  <div class="search-overlay">
+    <button class="close-search"><i class="fas fa-times"></i></button>
+    <div class="search-modal">
+      <input type="text" class="search-input" placeholder="ابحثي عن منتج..." autocomplete="off">
+      <div class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- ===== SCROLL TOP ===== -->
+  <button class="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast">
+    <div class="toast-icon">✓</div>
+    <div class="toast-text">
+      <strong>تمت الإضافة</strong>
+      <span>تم إضافة المنتج إلى سلة التسوق</span>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

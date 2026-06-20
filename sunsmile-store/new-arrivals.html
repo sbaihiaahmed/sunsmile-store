@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وصل حديثاً - Sunsmile</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span>🌟 شحن مجاني للطلبات فوق 500 د.م.</span>
+      <div>
+        <a href="tel:+212600000000"><i class="fas fa-phone"></i> +212 6 00 00 00 00</a>
+        <a href="https://wa.me/212600000000" target="_blank"><i class="fab fa-whatsapp"></i> واتساب</a>
+        <a href="https://instagram.com/sunsmile" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com/sunsmile" target="_blank"><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container navbar">
+      <button class="hamburger"><span></span><span></span><span></span></button>
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Sunsmile" onerror="this.style.display='none'">
+        <span class="logo-text">Sunsmile</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="promotions.html">التخفيضات</a>
+        <a href="new-arrivals.html" class="active">وصل حديثاً</a>
+        <a href="about.html">من نحن</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <div class="nav-icons">
+        <a href="#" data-search><i class="fas fa-search"></i></a>
+        <a href="cart.html"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header" style="background:linear-gradient(135deg,rgba(30,58,138,0.1),rgba(233,30,99,0.1));">
+    <div class="container">
+      <h1>✨ وصل حديثاً</h1>
+      <p>أحدث صيحات الموضة والتصاميم العصرية</p>
+    </div>
+  </section>
+
+  <section style="padding: 60px 0;">
+    <div class="container">
+      <div class="filters-section">
+        <div class="filters-row">
+          <div class="filter-group">
+            <label>المقاس</label>
+            <select id="filter-size">
+              <option value="">الكل</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>اللون</label>
+            <select id="filter-color">
+              <option value="">الكل</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>السعر: <span class="price-range-values"><span class="max">2000</span> د.م.</span></label>
+            <input type="range" class="price-range" min="0" max="2000" value="2000" step="50">
+          </div>
+          <button class="filter-reset-btn">🔄 إعادة تعيين</button>
+        </div>
+      </div>
+      <div class="products-grid" id="products-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Sunsmile</h3>
+          <p>متجر Sunsmile وجهتك الأولى لأرقى وأجمل الفساتين والقفاطين النسائية.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/sunsmile" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/sunsmile" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/212600000000" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="promotions.html">التخفيضات</a></li>
+            <li><a href="new-arrivals.html">وصل حديثاً</a></li>
+            <li><a href="about.html">من نحن</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><a href="tel:+212600000000"><i class="fas fa-phone"></i> +212 6 00 00 00 00</a></li>
+            <li><a href="https://wa.me/212600000000"><i class="fab fa-whatsapp"></i> واتساب</a></li>
+            <li><a href="mailto:info@sunsmile.ma"><i class="fas fa-envelope"></i> info@sunsmile.ma</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Sunsmile. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-overlay">
+    <button class="close-search"><i class="fas fa-times"></i></button>
+    <div class="search-modal">
+      <input type="text" class="search-input" placeholder="ابحثي عن منتج...">
+      <div class="search-results"></div>
+    </div>
+  </div>
+
+  <button class="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+  <div class="toast">
+    <div class="toast-icon">✓</div>
+    <div class="toast-text"><strong>تمت الإضافة</strong><span>تم إضافة المنتج إلى سلة التسوق</span></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const prods = StoreData.getProducts('new');
+      renderProducts(prods, 'products-grid');
+
+      document.querySelectorAll('.filter-group select').forEach(s => s.addEventListener('change', applyNewFilters));
+      document.querySelector('.price-range')?.addEventListener('input', applyNewFilters);
+      document.querySelector('.filter-reset-btn')?.addEventListener('click', () => {
+        document.querySelectorAll('.filter-group select').forEach(s => s.value = '');
+        document.querySelector('.price-range').value = 2000;
+        document.querySelector('.price-range-values .max').textContent = '2000';
+        applyNewFilters();
+      });
+
+      const sizeFilter = document.getElementById('filter-size');
+      ['XS','S','M','L','XL','2XL'].forEach(s => { const o = document.createElement('option'); o.value = s; o.textContent = s; sizeFilter.appendChild(o); });
+
+      const colorFilter = document.getElementById('filter-color');
+      [{v:'',l:'الكل'},{v:'#E91E63',l:'وردي'},{v:'#FF69B4',l:'وردي فاتح'},{v:'#1E3A8A',l:'أزرق ملكي'},{v:'#FFFFFF',l:'أبيض'},{v:'#000000',l:'أسود'},{v:'#FFD700',l:'ذهبي'}].forEach(c => { const o = document.createElement('option'); o.value = c.v; o.textContent = c.l; colorFilter.appendChild(o); });
+    });
+
+    function applyNewFilters() {
+      const size = document.getElementById('filter-size')?.value || '';
+      const color = document.getElementById('filter-color')?.value || '';
+      const maxPrice = parseInt(document.querySelector('.price-range')?.value || 2000);
+
+      const filtered = StoreData.filterProducts({
+        category: 'new',
+        size: size || null,
+        color: color || null,
+        maxPrice
+      });
+      renderProducts(filtered, 'products-grid');
+    }
+  </script>
+</body>
+</html>
